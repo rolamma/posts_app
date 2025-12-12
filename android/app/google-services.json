@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217283311360",
+    "project_id": "hashplusapp-aec02",
+    "storage_bucket": "hashplusapp-aec02.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217283311360:android:7ec2fbc658b76ef31225e5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiLE8qqezjGEuWU0GTQdrA8WApX-abFBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
